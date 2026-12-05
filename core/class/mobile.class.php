@@ -850,7 +850,11 @@ class mobile extends eqLogic
 		if ($token != null) {
 			if ($token == 'notifsBGDisabled') {
 				log::add('mobile', 'debug', '|| [ERROR] NOTIFICATION NOT SENT ─▶︎ The notification service is disabled on the phone.');
-				message::add(__CLASS__, __('Echec de l\'envoi de la notification', __FILE__) . ' ─▶︎ ' . __('le service est désactivé dans les paramètres du téléphone', __FILE__), 'notifsbgSend', 'alertNotifsSend');
+				if (config::byKey('hideNotifsBGDisabled', 'mobile', 0) == 1) {
+					log::add('mobile', 'warning', 'Notification not sent: the notification service is disabled on the phone');
+				} else {
+					message::add(__CLASS__, __('Echec de l\'envoi de la notification', __FILE__) . ' ─▶︎ ' . __('le service est désactivé dans les paramètres du téléphone', __FILE__), 'notifsbgSend', 'alertNotifsSend');
+				}
 				return;
 			}
 			if ($token == 'desactivate') {

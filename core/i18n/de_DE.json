@@ -29,6 +29,7 @@
         "File d\\'attente des notifications pleine, notification abandonnée": "Warteschlange für Benachrichtigungen voll, Benachrichtigung verworfen",
         "Id notification inexistant": "ID-Benachrichtigung nicht vorhanden",
         "Impossible d\\'ouvrir la file d\\'attente des notifications": "Die Benachrichtigungswarteschlange kann nicht geöffnet werden",
+        "Le service Cloud doit utiliser HTTPS.": "Der Cloud-Dienst muss HTTPS verwenden.",
         "Notification": "Benachrichtigung",
         "Notification Critique": "Kritische Benachrichtigung",
         "Notification Silencieuse": "Notification Silencieuse",

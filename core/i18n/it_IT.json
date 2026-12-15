@@ -29,6 +29,7 @@
         "File d\\'attente des notifications pleine, notification abandonnée": "Coda delle notifiche piena, notifica ignorata",
         "Id notification inexistant": "ID notifica inesistente",
         "Impossible d\\'ouvrir la file d\\'attente des notifications": "Impossibile aprire la coda delle notifiche",
+        "Le service Cloud doit utiliser HTTPS.": "Il servizio cloud deve utilizzare il protocollo HTTPS.",
         "Notification": "Notification",
         "Notification Critique": "Notification Critique",
         "Notification Silencieuse": "Notification Silencieuse",

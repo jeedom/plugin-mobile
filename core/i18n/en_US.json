@@ -29,6 +29,7 @@
         "File d\\'attente des notifications pleine, notification abandonnée": "Notification queue full, notification discarded",
         "Id notification inexistant": "ID not found",
         "Impossible d\\'ouvrir la file d\\'attente des notifications": "Unable to open the notification queue",
+        "Le service Cloud doit utiliser HTTPS.": "The cloud service must use HTTPS.",
         "Notification": "Notification",
         "Notification Critique": "Critical Notification",
         "Notification Silencieuse": "Notification Silencieuse",

@@ -33,6 +33,14 @@ if (!isConnect()) {
 				<input type="checkbox" class="configKey orm-control" data-l1key="askCasse" />
 			</div>
 		</div>
+		<div class="form-group">
+			<label class="col-sm-3 control-label">{{Ne pas signaler dans le centre des messages les notifications non délivrées}}
+				<sup><i class="fas fa-question-circle tooltips" title="{{Lorsque le service de notification est désactivé dans les paramètres du téléphone (mode veille, économie d'énergie...), l'échec est seulement écrit dans le log du plugin}}"></i></sup>
+			</label>
+			<div class="col-sm-1">
+				<input type="checkbox" class="configKey" data-l1key="hideNotifsBGDisabled" />
+			</div>
+		</div>
 		</div>
 	</fieldset>
 </form>

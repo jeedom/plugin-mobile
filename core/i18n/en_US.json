@@ -268,6 +268,8 @@
         "Fermer l'assistant": "Close the wizard"
     },
     "plugins\/mobile\/plugin_info\/configuration.php": {
+        "Lorsque le service de notification est désactivé dans les paramètres du téléphone (mode veille, économie d'énergie...), l'échec est seulement écrit dans le log du plugin": "When the notification service is disabled in the phone's settings (standby mode, power saving mode, etc.), the failure is only recorded in the plugin's log",
+        "Ne pas signaler dans le centre des messages les notifications non délivrées": "Do not report undelivered notifications in the message center",
         "Notifications de l'app": "App notifications",
         "Réponse Ask sensible à la case : ": "Ask answer sensitive to the box:"
     }

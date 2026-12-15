@@ -268,6 +268,8 @@
         "Fermer l'assistant": "Chiudi la procedura guidata"
     },
     "plugins\/mobile\/plugin_info\/configuration.php": {
+        "Lorsque le service de notification est désactivé dans les paramètres du téléphone (mode veille, économie d'énergie...), l'échec est seulement écrit dans le log du plugin": "Quando il servizio di notifica è disattivato nelle impostazioni del telefono (modalità standby, risparmio energetico...), l'errore viene semplicemente registrato nel log del plugin",
+        "Ne pas signaler dans le centre des messages les notifications non délivrées": "Non segnalare nel centro messaggi le notifiche non recapitate",
         "Notifications de l'app": "Notifications de l'app",
         "Réponse Ask sensible à la case : ": "Réponse Ask sensible à la case :"
     }

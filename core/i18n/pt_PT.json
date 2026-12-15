@@ -29,6 +29,7 @@
         "File d\\'attente des notifications pleine, notification abandonnée": "Fila de notificações cheia, notificação descartada",
         "Id notification inexistant": "ID de notificação inexistente",
         "Impossible d\\'ouvrir la file d\\'attente des notifications": "Não é possível abrir a fila de notificações",
+        "Le service Cloud doit utiliser HTTPS.": "O serviço na nuvem deve utilizar HTTPS.",
         "Notification": "Notificação",
         "Notification Critique": "Notificação Crítica",
         "Notification Silencieuse": "Notification Silencieuse",

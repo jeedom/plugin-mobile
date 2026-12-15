@@ -268,6 +268,8 @@
         "Fermer l'assistant": "Fechar o assistente"
     },
     "plugins\/mobile\/plugin_info\/configuration.php": {
+        "Lorsque le service de notification est désactivé dans les paramètres du téléphone (mode veille, économie d'énergie...), l'échec est seulement écrit dans le log du plugin": "Quando o serviço de notificações está desativado nas definições do telemóvel (modo de espera, poupança de energia...), a falha é apenas registada no registo do plugin",
+        "Ne pas signaler dans le centre des messages les notifications non délivrées": "Não indicar no centro de mensagens as notificações não entregues",
         "Notifications de l'app": "Notificações de aplicativos",
         "Réponse Ask sensible à la case : ": "Peça resposta sensível à caixa:"
     }
